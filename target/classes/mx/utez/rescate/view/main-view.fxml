@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="mx.utez.rescate.controller.MainController">
+    <top>
+        <VBox spacing="10">
+            <padding>
+                <Insets top="12" right="12" bottom="12" left="12"/>
+            </padding>
+            <Label text="Registro de Préstamos de Equipo (Extraordinario)" style="-fx-font-size: 16px; -fx-font-weight: bold;" />
+            <GridPane hgap="10" vgap="10">
+                <columnConstraints>
+                    <ColumnConstraints percentWidth="15"/>
+                    <ColumnConstraints percentWidth="35"/>
+                    <ColumnConstraints percentWidth="15"/>
+                    <ColumnConstraints percentWidth="35"/>
+                </columnConstraints>
+
+                <Label text="Folio:" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+                <TextField fx:id="txtFolio" promptText="Ej. A00001" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+
+                <Label text="Alumno:" GridPane.rowIndex="0" GridPane.columnIndex="2"/>
+                <TextField fx:id="txtAlumno" promptText="Nombre del alumno" GridPane.rowIndex="0" GridPane.columnIndex="3"/>
+
+                <Label text="Equipo:" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+                <TextField fx:id="txtEquipo" promptText="Ej. Laptop" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+
+                <HBox spacing="10" GridPane.rowIndex="1" GridPane.columnIndex="3">
+                    <Button text="Agregar" onAction="#onAgregar"/>
+                    <Button text="Cambiar estatus" onAction="#onCambiarEstatus"/>
+                    <Button text="Eliminar" onAction="#onEliminar"/>
+                    <Button text="Recargar archivo" onAction="#onRecargarArchivo"/>
+                </HBox>
+            </GridPane>
+        </VBox>
+    </top>
+
+    <center>
+        <VBox>
+            <padding>
+                <Insets top="12" right="12" bottom="12" left="12"/>
+            </padding>
+            <TableView fx:id="table" prefHeight="420">
+                <columns>
+                    <TableColumn fx:id="colFolio" text="Folio" prefWidth="120"/>
+                    <TableColumn fx:id="colAlumno" text="Alumno" prefWidth="220"/>
+                    <TableColumn fx:id="colEquipo" text="Equipo" prefWidth="160"/>
+                    <TableColumn fx:id="colEstatus" text="Estatus" prefWidth="140"/>
+                </columns>
+            </TableView>
+        </VBox>
+    </center>
+</BorderPane>
