@@ -7,7 +7,6 @@ Controller → Service → Repository → Archivo → UI
 
 El proyecto abre en IntelliJ, pero contiene **5 errores intencionales** relacionados con el flujo. Debes diagnosticar y corregir **mínimo 3**.
 
-Fecha de generación: 2026-04-28
 
 ---
 
