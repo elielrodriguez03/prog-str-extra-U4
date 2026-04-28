@@ -4,6 +4,7 @@ import mx.utez.rescate.model.EstatusPrestamo;
 import mx.utez.rescate.model.Prestamo;
 import mx.utez.rescate.util.PathsConfig;
 
+import java.io.IOException;
 import java.nio.charset.StandardCharsets;
 import java.nio.file.Files;
 import java.nio.file.Path;
@@ -55,14 +56,18 @@ public class PrestamoFileRepository {
                 try (var bw = Files.newBufferedWriter(path, StandardCharsets.UTF_8)) {
                     bw.write(toLine(p));
                     bw.newLine();
+                } catch (Exception e) {
+                    e.printStackTrace();
+                    return false;
                 }
-            }
+                }
 
-            return true;
-        } catch (Exception e) {
-            e.printStackTrace();
-            return false;
+            } catch (IOException e) {
+            throw new RuntimeException(e);
         }
+
+        return true;
+
     }
 
     private String toLine(Prestamo p) {

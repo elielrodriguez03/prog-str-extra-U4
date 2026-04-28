@@ -128,4 +128,11 @@ Rama:
 Errores corregidos:
 
 ### Mi diagnóstico y correcciones
-(Escribe aquí)
+
+Errores corregidos E1, E5, E4
+
+E1: Estaba mal interpretada la secuencia de if con ; y mal estructura
+
+E5: Mal comparacion en String con (==) solo arreglarla con (.equals)
+
+E4: Mal estructura de (try catch) y conservacion de regitros
