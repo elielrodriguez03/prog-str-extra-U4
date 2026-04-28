@@ -52,7 +52,6 @@ public class MainController {
 
         // ERROR INTENCIONAL (E3): no se reflejan cambios en tabla.
         // PISTA: revisa qué lista está ligada al TableView.
-
         refreshTable();
     }
 
@@ -94,6 +93,7 @@ public class MainController {
 
         //Se agregó "table.setItems(tableItems)"
         table.setItems(tableItems);
+
         // Falta tableItems.setAll(...) o table.setItems(...)
     }
 

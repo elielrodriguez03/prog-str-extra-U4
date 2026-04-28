@@ -122,10 +122,20 @@ A00001,Juan Perez,Laptop,PENDIENTE
 ---
 
 ## Sección del alumno (llenar al final)
-Nombre:
-Usuario GitHub:
-Rama:
-Errores corregidos:
+Nombre: Eder Gabriel García Vázquez
+Usuario GitHub: EdercitoFlow
+Rama: user/EdercitoFlow
+Errores corregidos: 1,2,5
 
 ### Mi diagnóstico y correcciones
-(Escribe aquí)
+1: El primer error tenía un punto y coma de más en un if
+
+2: Se descomentaron dos líneas que impedian inicializar el programa con la informacion en tabla
+
+5: Se cambió "==" con .equals() para comparar cadenas
+
+Flujo: (Alta)
+Empieza en main-view.fxml donde esta la tabla principal, ahí esta el botón Agregar que se conecta con el método onAgregar en controller/MainController ahí se guarda en las variables txt lo que agregamos en los campos de texto, después se conecta con el service en el método add que hace validaciones y los agrega al archivo con el método clearform() que limpia los campos de texto y después al método refreshtable() que hace que la tabla se refresque
+
+Flujo: (Eliminar)
+Empieza en main-view.fxml en el botón Eliminar que se conecta con onEliminar en controller/MainController, donde se guarda la linea que seleccionamos, se conecta con el service y el método eliminar y manda el folio para borrarlo mediante el folio
