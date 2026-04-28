@@ -144,3 +144,9 @@ Error 2
 Estaban comentados lo que era service  service.loadFromFile(); y refreshTable(); lo cual no permite que se le pasen los datos 
 a la tabla  (Solo descomente los metodos)
 
+Error 4 
+El problema es que cada registro nuevo se sobreescribe sobre cada registro nuevo
+
+Error 3
+Se crea una lista temporal pero NO se aplica a la tabla.
+
