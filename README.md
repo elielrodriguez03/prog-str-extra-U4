@@ -142,7 +142,7 @@ E5
 2) Por cada error:
    E1
    - Síntoma Marcaba ERROR 
-   - Dónde estaba (clase/método) En la clase PrestamoService y metodo add
+   - Dónde estaba (clase/método) En la clase  PrestamoService y metodo add
    - Qué cambiaste (breve)  Solo elimine ;
    E2
    - Síntoma no carga al iniciar
