@@ -122,10 +122,17 @@ A00001,Juan Perez,Laptop,PENDIENTE
 ---
 
 ## Sección del alumno (llenar al final)
-Nombre:
-Usuario GitHub:
-Rama:
+Nombre: Lucero Bahena Santana 
+Usuario GitHub:LUZ-BB
+Rama:LUZ-BB
 Errores corregidos:
-
+Error 1: validación defectuosa.
+Error 2: no carga al iniciar.
+Error 5: duplicados se permiten (comparación incorrecta).
 ### Mi diagnóstico y correcciones
-(Escribe aquí)
+-En el error 1 en PrestamoService en add había un punto y coma de más en el if que hacia que la otra linea fuera inalcanzable y solo quite el punto y coma.
+-En el error 2 en MainController el metodo initializate agregue service.loadFromFile(); y refreshTable(); para refrescar la tabla y no inicie vacia.
+-En el error 5 en PrestamoService en add habia una comparacion incorrecta pues comparar Strings con == puede fallar y mejor lo cambie a (Objects.equals(p.getFolio(), folio)) para que ahora si haga la comparacion correcta.
+
+
+

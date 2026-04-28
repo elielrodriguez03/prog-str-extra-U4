@@ -6,6 +6,7 @@ import mx.utez.rescate.repository.PrestamoFileRepository;
 
 import java.util.ArrayList;
 import java.util.List;
+import java.util.Objects;
 
 public class PrestamoService {
 
@@ -34,7 +35,7 @@ public class PrestamoService {
         // ERROR INTENCIONAL (E5): duplicados se permiten (comparación incorrecta).
         // PISTA: comparar Strings con == puede fallar.
         for (Prestamo p : prestamos) {
-            if (p.getFolio() == folio) {
+            if (Objects.equals(p.getFolio(), folio)) {
                 return "Folio duplicado";
             }
         }
