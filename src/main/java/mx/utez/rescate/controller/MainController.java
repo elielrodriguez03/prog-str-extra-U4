@@ -31,6 +31,8 @@ public class MainController {
         colEstatus.setCellValueFactory(cd -> new SimpleStringProperty(cd.getValue().getEstatus().name()));
 
         table.setItems(tableItems);
+        service.loadFromFile();
+        refreshTable();
 
         // ERROR INTENCIONAL (E2): no carga al iniciar.
         // PISTA: si data/prestamos.csv tiene datos pero la tabla inicia vacía, revisa initialize().
@@ -88,6 +90,7 @@ public class MainController {
         // ERROR INTENCIONAL (E3): se crea una lista temporal pero NO se aplica a la tabla.
         ObservableList<Prestamo> temp = FXCollections.observableArrayList(service.getAll());
         // Falta tableItems.setAll(...) o table.setItems(...)
+        table.setItems(tableItems);
     }
 
     private void clearForm() {
