@@ -122,10 +122,37 @@ A00001,Juan Perez,Laptop,PENDIENTE
 ---
 
 ## Sección del alumno (llenar al final)
-Nombre:
-Usuario GitHub:
-Rama:
-Errores corregidos:
+Nombre:Pedro Gael Bahena Hernandez
+Usuario GitHub:peterparkerGG
+Rama:user/peterparkerGG
+Errores corregidos:E1,E2,E4,E5
 
 ### Mi diagnóstico y correcciones
-(Escribe aquí)
+E1:
+Sintoma: Un ;
+Donde estaba: En la clase PrestamoService y metodo add
+Que cambie: Quite el punto y coma del if ya que marcaba un error y no dejaba ejecutar al otro
+
+E2:
+Sintoma: Las lineas de codigo estaban comentadas
+Donde estaba: En la clase MainController en el metodo Inicializar
+Que cambie: Descomente las dos lineas de codigo que estaban comentadas
+
+E4:
+Sintoma: El for es el que causaba el error ya que solo guardaba el ultimo registro
+Donde estaba: En la clase PrestamoFileRepository en el metodo save
+Que cambie: Meti el ciclo for dentro del try.
+
+E5:
+Sintoma: El doble igual (==) estaba mal
+Donde estaba: En la clase PrestamoService  y metodo add
+Que cambie: Quite el doble igual y en su lugar puse un .equals() y dentro el folio
+
+FLUJO CORRECTO:
+Alta:
+1.Todo comienza en el mainview
+2.El usuario ingresa los datos en los textfield
+3.Se ejecuta el metodo onAgregar en el MainController y tomamos los datos ingresados.
+4.Llamamos al metodo cleanForm en MainController
+5.Llamamos al metodo refreshTable en MainController
+

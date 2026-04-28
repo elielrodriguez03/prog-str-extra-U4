@@ -51,12 +51,15 @@ public class PrestamoFileRepository {
 
             // ERROR INTENCIONAL (E4): NO conserva todos los registros.
             // PISTA: revisa si el archivo final tiene 1 o todos los préstamos.
-            for (Prestamo p : prestamos) {
+
                 try (var bw = Files.newBufferedWriter(path, StandardCharsets.UTF_8)) {
-                    bw.write(toLine(p));
-                    bw.newLine();
+                    for (Prestamo p : prestamos) {
+                        bw.write(toLine(p));
+                        bw.newLine();
+
+                    }
                 }
-            }
+
 
             return true;
         } catch (Exception e) {
