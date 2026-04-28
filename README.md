@@ -146,7 +146,14 @@ clase PrestamoService y metodo add.
 5. Qué cambiaste (breve)
 Cambie el comparador logico de "p.getFolio() == folio" por "p.getFolio().equals(folio)"
 
+3. Síntoma: reflejan cambios en tabla, y agregue las variables para que se almacenaran.
 
+3. Dónde estaba (clase/método)
+clase MainController, metodo refresh tabla.
+
+3. Qué cambiaste (breve)
+agregue esta linea para que se reflejara en la tabla los datos "tableItems.setAll(temp);"
+agregue para que se almacene la variable = ejemplo " String folio = txtFolio.getText();"
 
 Explica el flujo correcto:
 Alta (6–8 pasos)

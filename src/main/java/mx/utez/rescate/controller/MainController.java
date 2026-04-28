@@ -44,13 +44,15 @@ public class MainController {
 
     @FXML
     public void onAgregar() {
+        String folio = txtFolio.getText();
+        String alumno = txtAlumno.getText();
+        String equipo = txtEquipo.getText();
         String err = service.add(txtFolio.getText(), txtAlumno.getText(), txtEquipo.getText());
         if (err != null) {
             alert(Alert.AlertType.ERROR, err);
             return;
         }
         clearForm();
-
         // ERROR INTENCIONAL (E3): no se reflejan cambios en tabla.
         // PISTA: revisa qué lista está ligada al TableView.
         refreshTable();
@@ -91,6 +93,7 @@ public class MainController {
     private void refreshTable() {
         // ERROR INTENCIONAL (E3): se crea una lista temporal pero NO se aplica a la tabla.
         ObservableList<Prestamo> temp = FXCollections.observableArrayList(service.getAll());
+        tableItems.setAll(temp);
         // Falta tableItems.setAll(...) o table.setItems(...)
     }
 
