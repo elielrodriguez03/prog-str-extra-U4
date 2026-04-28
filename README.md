@@ -122,10 +122,30 @@ A00001,Juan Perez,Laptop,PENDIENTE
 ---
 
 ## Sección del alumno (llenar al final)
-Nombre:
-Usuario GitHub:
-Rama:
+Nombre:Avila Baeza luis Javier
+Usuario GitHub:20253ds092
+Rama:luis-baeza-u4-extraordinario
 Errores corregidos:
-
+1:quitamos el punto y coma que impedia al programa ejecutarse adecuadamente
+3:Coloamos l
+5: correjimos la condicin con un .equals para que  reconociera lo que  necesitabamsos
 ### Mi diagnóstico y correcciones
-(Escribe aquí)
+E1: 
+sintoma: no corria el codigo
+se econtraba en el prestamo service en la linea 27
+cambie: quite un punto y coma que obstaculisva al codigo
+E3:
+sintoma: no corria el codigo
+se econtraba en el main controller en agregar y en refrescar
+: coloque las listas que va a utiliza mediente los comandos  "        table.setItems(tableItems);"
+"
+
+
+E5:
+sintoma: tenia yuna validaacion incompleta
+se econtraba en el prestamo service 
+cambie: puse .equals para que la validacion fuera correcta
+
+
+
+
