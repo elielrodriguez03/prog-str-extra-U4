@@ -122,10 +122,37 @@ A00001,Juan Perez,Laptop,PENDIENTE
 ---
 
 ## Sección del alumno (llenar al final)
-Nombre:
-Usuario GitHub:
+Nombre: Alondra Yolotzin Omaña Silva
+Usuario GitHub: yolotzin-12
 Rama:
-Errores corregidos:
+Errores corregidos: Error 1, Error 2, Error 3, Error 4, Error 5
 
 ### Mi diagnóstico y correcciones
-(Escribe aquí)
+Error corregido (E1)
+Validacion defectuosa siempre dice folio invalido en prestamoservice.java
+Un punto y coma en un if que estaba al final y se quito
+
+Error coregido (E2)
+no carga al iniciar en Maincontroller.java
+faltaba agregar al metodo initialize la manera de entrar al service y refrescar la tabla
+
+Error corregido (E3)
+Se crea una lista temporal, pero no se aplica a la tabla en PrestamoService.java en el metodo refreshTable
+faltaba el table.setItems(tableItems); y se agrego
+
+Error coregido (E4)
+No conserva todos los registros en PrestamoFileRepository.java
+el try estaba fuera del for, y lo meti dentro del for, para que se haga el ciclo y ahora si salgan todos los registros
+
+
+Error corregido (E5)
+comparacion incorrecta en PrestamoService.Java
+en el metodo Public String add
+tiene dos ==, solo es uno y el signo de admiracion !=
+
+
+
+
+
+
+
