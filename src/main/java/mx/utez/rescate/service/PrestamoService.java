@@ -24,7 +24,7 @@ public class PrestamoService {
     public String add(String folio, String alumno, String equipo) {
         // ERROR INTENCIONAL (E1): validación defectuosa.
         // PISTA: si siempre falla "Folio inválido", revisa la condición.
-        if (folio == null || folio.trim().isEmpty()) { //el; de mas
+        if (folio == null || folio.trim().isEmpty()) {        ///el; de mas
             return "Folio inválido";
         }
 
@@ -34,7 +34,7 @@ public class PrestamoService {
         // ERROR INTENCIONAL (E5): duplicados se permiten (comparación incorrecta).
         // PISTA: comparar Strings con == puede fallar.
         for (Prestamo p : prestamos) {
-            if (p.getFolio() .equals(folio) ) {   /// poner el .equals
+            if (p.getFolio().equals(folio) ) {   // poner el .equals
                 return "Folio duplicado";
             }
         }
