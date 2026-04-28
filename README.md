@@ -130,7 +130,13 @@ Errores corregidos:
 ### Mi diagnóstico y correcciones
 
 Error 1 
-En la line 31 de PrestamoService, el error era es que tenía un punto y coma (;)
+En la linea 31 de PrestamoService, el error era es que tenía un punto y coma (;)
 después de la condición y eso no dejaba que se ejecutara el if correctamenete.
 (Resolviendo esto, el programa ya ejecuta).
+
+Error 5
+En PrestamoService, en la validacion para evitar que haya folio duplicados, había una 
+comparación de cadenas con (==) lo cual es incorrecto
+Para comparar cadenas lo mejor es usar (.equals), esa fue la corrección que hice y ahora la validacion funciona.
+
 
