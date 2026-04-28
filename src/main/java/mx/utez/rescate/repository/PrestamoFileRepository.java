@@ -46,6 +46,7 @@ public class PrestamoFileRepository {
     }
 
     public boolean save(List<Prestamo> prestamos) {
+
         try {
             Files.createDirectories(path.getParent());
 
@@ -64,6 +65,7 @@ public class PrestamoFileRepository {
             return false;
         }
     }
+
 
     private String toLine(Prestamo p) {
         return p.getFolio() + "," + p.getAlumno() + "," + p.getEquipo() + "," + p.getEstatus().name();

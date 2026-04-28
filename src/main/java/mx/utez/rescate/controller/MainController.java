@@ -6,6 +6,7 @@ import javafx.collections.ObservableList;
 import javafx.fxml.FXML;
 import javafx.scene.control.*;
 import mx.utez.rescate.model.Prestamo;
+import mx.utez.rescate.repository.PrestamoFileRepository;
 import mx.utez.rescate.service.PrestamoService;
 
 public class MainController {
@@ -14,7 +15,7 @@ public class MainController {
     @FXML private TextField txtAlumno;
     @FXML private TextField txtEquipo;
 
-    @FXML private TableView<Prestamo> table;
+    @FXML private TableView<Prestamo>table;
     @FXML private TableColumn<Prestamo, String> colFolio;
     @FXML private TableColumn<Prestamo, String> colAlumno;
     @FXML private TableColumn<Prestamo, String> colEquipo;
@@ -50,6 +51,7 @@ public class MainController {
 
         // ERROR INTENCIONAL (E3): no se reflejan cambios en tabla.
         // PISTA: revisa qué lista está ligada al TableView.
+
         refreshTable();
     }
 
@@ -88,6 +90,9 @@ public class MainController {
     private void refreshTable() {
         // ERROR INTENCIONAL (E3): se crea una lista temporal pero NO se aplica a la tabla.
         ObservableList<Prestamo> temp = FXCollections.observableArrayList(service.getAll());
+
+        //Se agregó "table.setItems(tableItems)"
+        table.setItems(tableItems);
         // Falta tableItems.setAll(...) o table.setItems(...)
     }
 
