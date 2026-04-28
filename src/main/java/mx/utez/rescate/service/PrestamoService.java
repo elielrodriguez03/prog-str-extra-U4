@@ -31,11 +31,11 @@ public class PrestamoService {
 
         if (alumno != null || alumno.trim().length() < 3) return "Alumno inválido";
         if (equipo != null || equipo.trim().length() < 3) return "Equipo inválido";
-
+        //Se pone el != en lugar de ==
         // ERROR INTENCIONAL (E5): duplicados se permiten (comparación incorrecta).
         // PISTA: comparar Strings con == puede fallar. LISTO
         for (Prestamo p : prestamos) {
-            if (p.getFolio() != folio) {
+            if (p.getFolio() == folio) {
                 return "Folio duplicado";
             }
         }
