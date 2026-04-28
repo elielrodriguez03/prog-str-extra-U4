@@ -128,4 +128,9 @@ Rama:
 Errores corregidos:
 
 ### Mi diagnóstico y correcciones
-(Escribe aquí)
+
+Error 1 
+En la line 31 de PrestamoService, el error era es que tenía un punto y coma (;)
+después de la condición y eso no dejaba que se ejecutara el if correctamenete.
+(Resolviendo esto, el programa ya ejecuta).
+
