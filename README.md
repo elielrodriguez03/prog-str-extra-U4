@@ -128,4 +128,19 @@ Rama:
 Errores corregidos:
 
 ### Mi diagnóstico y correcciones
-(Escribe aquí)
+Errores corregidos (E1, E2)
+
+1. Síntoma: error en el PrestamoService en el "if que evalua el folio" tenia un (;) punto y coma".
+
+1. Dónde estaba (clase/método)
+1.-En la clase PrestamoService, metodo; add.
+
+1. Qué cambiaste (breve)
+1.- borre el ";" de el If donde esta el folio tenia uno al final antes de la llave(}).
+
+
+
+Explica el flujo correcto:
+Alta (6–8 pasos)
+Eliminar o Cambiar estatus (6–8 pasos)
+
