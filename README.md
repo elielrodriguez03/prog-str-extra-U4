@@ -130,3 +130,4 @@ Errores corregidos:
 ### Mi diagnóstico y correcciones
 E1: el error es que habia un punto y coma que no dejaba que se ejecutaran las validaciones 
 E5: se estaba usando "==" para comparar, en lugar de "equals()"
+E2: faltaba agregar el loadfromfile y el refresh (ya estaban en le codigo pero estaban como comentarios)
