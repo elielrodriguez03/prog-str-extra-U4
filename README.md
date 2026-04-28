@@ -128,4 +128,4 @@ Rama:
 Errores corregidos:
 
 ### Mi diagnóstico y correcciones
-(Escribe aquí)
+E1: el error es que habia un punto y coma que no dejaba que se ejecutaran las validaciones 
