@@ -122,10 +122,54 @@ A00001,Juan Perez,Laptop,PENDIENTE
 ---
 
 ## Sección del alumno (llenar al final)
-Nombre:
-Usuario GitHub:
-Rama:
-Errores corregidos:
+Nombre: Melisa Casandra Sanchez Vazquez 
+Usuario GitHub: MISA-BB
+Rama:user/MISA-BB
+Errores corregidos:E1,E2,E3/2, E5
 
 ### Mi diagnóstico y correcciones
 (Escribe aquí)
+1) Errores corregidos (E1, E2, ...)
+
+E1
+E2
+la mitad de E3
+E5
+
+
+
+
+2) Por cada error:
+   E1
+   - Síntoma Marcaba ERROR 
+   - Dónde estaba (clase/método) En la clase PrestamoService y metodo add
+   - Qué cambiaste (breve)  Solo elimine ;
+   E2
+   - Síntoma no carga al iniciar
+   - Dónde estaba (clase/método)  En la clase MainController y metodo initialize
+   - Qué cambiaste (breve)  Solo agregue service.loadFromFile(); y freshTable();
+   E3 p2
+   - Síntoma se crea una lista temporal pero NO se aplica a la tabla.
+   - Dónde estaba (clase/método)  En la clase MainController y metodo refreshTable
+   - Qué cambiaste (breve)  Solo agregue tableItems.setAll(); y table.setItems(tableItems);
+   E5
+   - Síntoma duplicados se permiten (comparación incorrecta).
+   - Dónde estaba (clase/método) En la clase PrestamoService y metodo add
+   - Qué cambiaste (breve)  cambie if (p.getFolio() == folio) por if (Objects.equals(p.getFolio(), folio))
+
+
+
+3) Explica el flujo correcto:
+   - Alta (6–8 pasos)
+   - 1.Se vizualiza desde el view 2.
+   - ingresas los datos  
+   - 3.le das al botón guardar 
+   - 4.desde ahi se va al main controller y 
+   - en el metodo onAgregar se validan algunas cosas 
+   - Eliminar o Cambiar estatus (6–8 pasos)
+   - 1.Se vizualiza desde el view 
+   - 2.selecciona en la parte inferior 
+   - 3.le das al botón eliminar
+   - 4.desde ahi se va al main controller y
+   - en el metodo onEliminar se validan algunas cosas
+---

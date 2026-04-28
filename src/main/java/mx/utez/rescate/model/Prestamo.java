@@ -25,7 +25,7 @@ public class Prestamo {
     public void setEquipo(String equipo) { this.equipo = equipo; }
 
     public EstatusPrestamo getEstatus() { return estatus; }
-    public void setEstatus(EstatusPrestamo estatus) { this.estatus = estatus; }
+    public void setEstates(EstatusPrestamo estatus) { this.estatus = estatus; }
 
     @Override
     public boolean equals(Object o) {

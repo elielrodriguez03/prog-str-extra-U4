@@ -25,17 +25,21 @@ public class MainController {
 
     @FXML
     public void initialize() {
-        colFolio.setCellValueFactory(cd -> new SimpleStringProperty(cd.getValue().getFolio()));
+        colFolio.setCellValueFactory( cd  -> new SimpleStringProperty(cd.getValue().getFolio()));
         colAlumno.setCellValueFactory(cd -> new SimpleStringProperty(cd.getValue().getAlumno()));
         colEquipo.setCellValueFactory(cd -> new SimpleStringProperty(cd.getValue().getEquipo()));
         colEstatus.setCellValueFactory(cd -> new SimpleStringProperty(cd.getValue().getEstatus().name()));
 
         table.setItems(tableItems);
+        service.loadFromFile();
+        tableItems.setAll();
+        refreshTable(); // AGREGUE
 
         // ERROR INTENCIONAL (E2): no carga al iniciar.
         // PISTA: si data/prestamos.csv tiene datos pero la tabla inicia vacía, revisa initialize().
         // service.loadFromFile();
         // refreshTable();
+        //set.doll
     }
 
     @FXML
@@ -50,6 +54,8 @@ public class MainController {
         // ERROR INTENCIONAL (E3): no se reflejan cambios en tabla.
         // PISTA: revisa qué lista está ligada al TableView.
         refreshTable();
+
+
     }
 
     @FXML
@@ -82,12 +88,16 @@ public class MainController {
     public void onRecargarArchivo() {
         service.loadFromFile();
         refreshTable();
+
     }
 
     private void refreshTable() {
         // ERROR INTENCIONAL (E3): se crea una lista temporal pero NO se aplica a la tabla.
         ObservableList<Prestamo> temp = FXCollections.observableArrayList(service.getAll());
         // Falta tableItems.setAll(...) o table.setItems(...)
+        tableItems.setAll(); //AGREGUE
+        table.setItems(tableItems);
+
     }
 
     private void clearForm() {

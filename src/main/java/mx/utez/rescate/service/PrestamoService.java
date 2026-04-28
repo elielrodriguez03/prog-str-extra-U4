@@ -6,6 +6,7 @@ import mx.utez.rescate.repository.PrestamoFileRepository;
 
 import java.util.ArrayList;
 import java.util.List;
+import java.util.Objects;
 
 public class PrestamoService {
 
@@ -24,17 +25,22 @@ public class PrestamoService {
     public String add(String folio, String alumno, String equipo) {
         // ERROR INTENCIONAL (E1): validación defectuosa.
         // PISTA: si siempre falla "Folio inválido", revisa la condición.
-        if (folio == null || folio.trim().isEmpty()); {
+        if (folio == null || folio.trim().isEmpty()) { // quite ;
             return "Folio inválido";
         }
 
-        if (alumno == null || alumno.trim().length() < 3) return "Alumno inválido";
-        if (equipo == null || equipo.trim().length() < 3) return "Equipo inválido";
+        if (alumno == null || alumno.trim().length() < 3){
+            return "Alumno inválido";
+        }
+        if (equipo == null || equipo.trim().length() < 3){
+            return "Equipo inválido";
+        }
 
         // ERROR INTENCIONAL (E5): duplicados se permiten (comparación incorrecta).
         // PISTA: comparar Strings con == puede fallar.
         for (Prestamo p : prestamos) {
-            if (p.getFolio() == folio) {
+            if (Objects.equals(p.getFolio(), folio)) { // cambie if (p.getFolio() == folio) {
+
                 return "Folio duplicado";
             }
         }
@@ -48,7 +54,7 @@ public class PrestamoService {
         if (folio == null) return "Selecciona un registro";
         for (Prestamo p : prestamos) {
             if (p.getFolio().equals(folio)) {
-                p.setEstatus(p.getEstatus() == EstatusPrestamo.PENDIENTE ? EstatusPrestamo.DEVUELTO : EstatusPrestamo.PENDIENTE);
+                p.setEstates(p.getEstatus() == EstatusPrestamo.PENDIENTE ? EstatusPrestamo.DEVUELTO : EstatusPrestamo.PENDIENTE);
                 repository.save(prestamos);
                 return null;
             }
