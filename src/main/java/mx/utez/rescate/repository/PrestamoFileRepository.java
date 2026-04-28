@@ -27,7 +27,7 @@ public class PrestamoFileRepository {
                 line = line.trim();
                 if (line.isEmpty()) continue;
 
-                String[] parts = line.split(",");
+                String[] parts = line.split(" ");
                 if (parts.length < 4) continue;
 
                 String folio = parts[0].trim();

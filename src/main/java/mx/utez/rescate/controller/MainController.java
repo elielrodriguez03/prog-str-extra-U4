@@ -40,9 +40,9 @@ public class MainController {
 
     @FXML
     public void onAgregar() {
-        String err = service.add(txtFolio.getText(), txtAlumno.getText(), txtEquipo.getText());
-        if (err != null) {
-            alert(Alert.AlertType.ERROR, err);
+        String error = service.add(txtFolio.getText(), txtAlumno.getText(), txtEquipo.getText());
+        if (error != null) {
+            alert(Alert.AlertType.ERROR, error);
             return;
         }
         clearForm();
@@ -88,6 +88,8 @@ public class MainController {
         // ERROR INTENCIONAL (E3): se crea una lista temporal pero NO se aplica a la tabla.
         ObservableList<Prestamo> temp = FXCollections.observableArrayList(service.getAll());
         // Falta tableItems.setAll(...) o table.setItems(...)
+        tableItems.setAll(temp);
+        refreshTable();
     }
 
     private void clearForm() {

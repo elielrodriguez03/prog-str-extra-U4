@@ -10,6 +10,7 @@ public class App extends Application {
     @Override
     public void start(Stage stage) throws Exception {
         // Carga correcta del FXML desde resources (ruta absoluta)
+
         FXMLLoader loader = new FXMLLoader(App.class.getResource("/mx/utez/rescate/view/main-view.fxml"));
         Scene scene = new Scene(loader.load());
         stage.setTitle("Rescate JavaFX - Préstamos");
