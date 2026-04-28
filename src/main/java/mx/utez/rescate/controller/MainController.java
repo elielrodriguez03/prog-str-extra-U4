@@ -91,7 +91,7 @@ public class MainController {
         // ERROR INTENCIONAL (E3): se crea una lista temporal pero NO se aplica a la tabla.
         ObservableList<Prestamo> temp = FXCollections.observableArrayList(service.getAll());
         table.setItems(tableItems);
-        // Falta tableItems.setAll(...) o table.setItems(...) LISTO
+        // Falta table.setItems(tableItemes) LISTO
     }
 
     private void clearForm() {

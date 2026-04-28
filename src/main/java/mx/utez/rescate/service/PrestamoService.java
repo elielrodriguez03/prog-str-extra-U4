@@ -23,7 +23,8 @@ public class PrestamoService {
 
     public String add(String folio, String alumno, String equipo) {
         // ERROR INTENCIONAL (E1): validación defectuosa.
-        // PISTA: si siempre falla "Folio inválido", revisa la condición. LISTO
+        // PISTA: si siempre falla "Folio inválido", revisa la condición.
+        //se quita el punto y coma
         if (folio == null || folio.trim().isEmpty()) {
             return "Folio inválido";
         }
