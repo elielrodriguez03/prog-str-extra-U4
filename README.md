@@ -153,6 +153,7 @@ E5
    - Síntoma se crea una lista temporal pero NO se aplica a la tabla.
    - Dónde estaba (clase/método)  En la clase MainController y metodo refreshTable
    - Qué cambiaste (breve)  Solo agregue tableItems.setAll(); y table.setItems(tableItems);
+   - 
    E5
    - Síntoma duplicados se permiten (comparación incorrecta).
    - Dónde estaba (clase/método) En la clase PrestamoService y metodo add
