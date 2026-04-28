@@ -122,12 +122,14 @@ A00001,Juan Perez,Laptop,PENDIENTE
 ---
 
 ## Sección del alumno (llenar al final)
-Nombre:
-Usuario GitHub:
-Rama:
-Errores corregidos:
+Nombre: jonathan josue hernandez perez 
+Usuario GitHub:JosuePapuBv
+Rama: user/JosuePapuBv
+Errores corregidos: 1, 5, 2
 
 ### Mi diagnóstico y correcciones
+el codigo etsaba en su mayor parte bien hecho, simplemente habia unos errores diminutos que afectaban a la ejecucion 
 E1: el error es que habia un punto y coma que no dejaba que se ejecutaran las validaciones 
 E5: se estaba usando "==" para comparar, en lugar de "equals()"
 E2: faltaba agregar el loadfromfile y el refresh (ya estaban en le codigo pero estaban como comentarios)
+E3: agregue un table.setitems
