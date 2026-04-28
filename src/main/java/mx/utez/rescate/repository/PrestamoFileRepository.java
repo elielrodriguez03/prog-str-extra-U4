@@ -46,13 +46,13 @@ public class PrestamoFileRepository {
     }
 
     public boolean save(List<Prestamo> prestamos) {
-        for (Prestamo p : prestamos) {
-       // try {Files.createDirectories(path.getParent());
+       // for (Prestamo p : prestamos) {
+        try {Files.createDirectories(path.getParent());
 
             // ERROR INTENCIONAL (E4): NO conserva todos los registros.
             // PISTA: revisa si el archivo final tiene 1 o todos los préstamos.
-            //for (Prestamo p : prestamos) {
-            try {Files.createDirectories(path.getParent());
+            for (Prestamo p : prestamos) {
+            //try {Files.createDirectories(path.getParent());
                 try (var bw = Files.newBufferedWriter(path, StandardCharsets.UTF_8)) {
                     bw.write(toLine(p));
                     bw.newLine();

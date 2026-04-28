@@ -122,10 +122,17 @@ A00001,Juan Perez,Laptop,PENDIENTE
 ---
 
 ## Sección del alumno (llenar al final)
-Nombre:
-Usuario GitHub:
-Rama:
-Errores corregidos:
+Nombre:Arantza Saddai Hernandez Martinez
+Usuario GitHub:ARY-BB
+Rama:user/ARY-BB
+Errores corregidos:E1, E2, E5, 
 
 ### Mi diagnóstico y correcciones
 (Escribe aquí)
+En el error 1 solo se quito un ; pq estaba de mas, ya que si ese estaba en el lugar hacia que el
+codigo no corriera como debe de ser. En el error 5 se puso un .equals para poder comparar
+entre los string ya que con = puede haber fallas y ese nos ayuda a poder comparar bien. 
+En el error 2 lo que teniamos que hacer era descomentar l0o que estaba comentado uno era para poder refrescar
+la tabla una vez se hiciera el proceso y el otro para sinceramente no me acueredo bien pero me parece que 
+es para ver en la lista. En el 4 lo que se tenia que hacer era poder cambiar el for afuera del try pero la verdad es que 
+no pude hacerlo muy bien pero si tenia la idea pq el for tiene que ir antes del try. 
