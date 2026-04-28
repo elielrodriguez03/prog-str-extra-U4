@@ -34,7 +34,7 @@ public class PrestamoService {
         // ERROR INTENCIONAL (E5): duplicados se permiten (comparación incorrecta).
         // PISTA: comparar Strings con == puede fallar.
         for (Prestamo p : prestamos) {
-            if (p.getFolio() .equals(folio) ) { //tenia que ser diferente de  no ==
+            if (p.getFolio() .equals(folio) ) { //tenia que usrar el.equals
                 return "Folio duplicado";
             }
         }

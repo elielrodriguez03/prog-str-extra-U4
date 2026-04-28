@@ -90,8 +90,9 @@ public class MainController {
 
     private void refreshTable() {
         // ERROR INTENCIONAL (E3): se crea una lista temporal pero NO se aplica a la tabla.
-        ObservableList<Prestamo> prestamos = FXCollections.observableArrayList(service.getAll());
+        ObservableList<Prestamo>  prestamos = FXCollections.observableArrayList(service.getAll());
         tableItems.setAll(tableItems);
+        table.setItems(tableItems);
         // Falta tableItems.setAll(...) o table.setItems(...)
     }
 
