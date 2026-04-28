@@ -33,13 +33,16 @@ public class MainController {
         table.setItems(tableItems);
 
         // ERROR INTENCIONAL (E2): no carga al iniciar.
-        // PISTA: si data/prestamos.csv tiene datos pero la tabla inicia vacía, revisa initialize().
-        // service.loadFromFile();
-        // refreshTable();
+        // PISTA: si data/prestamos.csv tiene datos pero la tabla inicia vacía, revisa initialize(). LISTO
+        service.loadFromFile();
+        refreshTable();
     }
 
     @FXML
     public void onAgregar() {
+        Prestamo sel = table.getSelectionModel().getSelectedItem();
+        String folio = sel != null ? sel.getFolio() : null;
+
         String err = service.add(txtFolio.getText(), txtAlumno.getText(), txtEquipo.getText());
         if (err != null) {
             alert(Alert.AlertType.ERROR, err);
@@ -87,7 +90,8 @@ public class MainController {
     private void refreshTable() {
         // ERROR INTENCIONAL (E3): se crea una lista temporal pero NO se aplica a la tabla.
         ObservableList<Prestamo> temp = FXCollections.observableArrayList(service.getAll());
-        // Falta tableItems.setAll(...) o table.setItems(...)
+        table.setItems(tableItems);
+        // Falta tableItems.setAll(...) o table.setItems(...) LISTO
     }
 
     private void clearForm() {
