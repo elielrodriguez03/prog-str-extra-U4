@@ -145,6 +145,7 @@ E5
    - Dónde estaba (clase/método) En la clase  PrestamoService y metodo add
    - Qué cambiaste (breve)  Solo elimine ;
    E2
+   - 
    - Síntoma no carga al iniciar
    - Dónde estaba (clase/método)  En la clase MainController y metodo initialize
    - Qué cambiaste (breve)  Solo agregue service.loadFromFile(); y freshTable();
