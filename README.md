@@ -129,3 +129,4 @@ Errores corregidos:
 
 ### Mi diagnóstico y correcciones
 E1: el error es que habia un punto y coma que no dejaba que se ejecutaran las validaciones 
+E5: se estaba usando "==" para comparar, en lugar de "equals()"
