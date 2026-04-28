@@ -6,6 +6,7 @@ import javafx.collections.ObservableList;
 import javafx.fxml.FXML;
 import javafx.scene.control.*;
 import mx.utez.rescate.model.Prestamo;
+import mx.utez.rescate.repository.PrestamoFileRepository;
 import mx.utez.rescate.service.PrestamoService;
 
 public class MainController {
@@ -22,6 +23,7 @@ public class MainController {
 
     private final PrestamoService service = new PrestamoService();
     private final ObservableList<Prestamo> tableItems = FXCollections.observableArrayList();
+    private final PrestamoFileRepository repository = new PrestamoFileRepository();
 
     @FXML
     public void initialize() {
@@ -29,12 +31,14 @@ public class MainController {
         colAlumno.setCellValueFactory(cd -> new SimpleStringProperty(cd.getValue().getAlumno()));
         colEquipo.setCellValueFactory(cd -> new SimpleStringProperty(cd.getValue().getEquipo()));
         colEstatus.setCellValueFactory(cd -> new SimpleStringProperty(cd.getValue().getEstatus().name()));
+        service.loadFromFile();
+        refreshTable();
 
         table.setItems(tableItems);
-
         // ERROR INTENCIONAL (E2): no carga al iniciar.
         // PISTA: si data/prestamos.csv tiene datos pero la tabla inicia vacía, revisa initialize().
         // service.loadFromFile();
+        onRecargarArchivo();
         // refreshTable();
     }
 

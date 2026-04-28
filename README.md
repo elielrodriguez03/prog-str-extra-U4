@@ -128,7 +128,7 @@ Rama:
 Errores corregidos:
 
 ### Mi diagnóstico y correcciones
-Errores corregidos (E1, E2)
+Errores corregidos (E1, E5)
 
 1. Síntoma: error en el PrestamoService en el "if que evalua el folio" tenia un (;) punto y coma".
 
@@ -137,6 +137,14 @@ Errores corregidos (E1, E2)
 
 1. Qué cambiaste (breve)
 1.- borre el ";" de el If donde esta el folio tenia uno al final antes de la llave(}).
+
+5. Síntoma: comparacion incorrrecta, los mensajes no se pueden comprarar con comparadores logicos.
+
+5. Dónde estaba (clase/método)
+clase PrestamoService y metodo add.
+
+5. Qué cambiaste (breve)
+Cambie el comparador logico de "p.getFolio() == folio" por "p.getFolio().equals(folio)"
 
 
 
