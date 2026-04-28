@@ -1,4 +1,4 @@
-# Examen Extraordinario (Individual) - Rescate JavaFX (Run normal en IntelliJ)
+# Examen Extraordinario (Individual) - Rescate JavaFX 
 
 ## Propósito
 Este examen evalúa tu capacidad para seguir y corregir el flujo de una aplicación JavaFX con arquitectura de 3 capas:
@@ -92,7 +92,7 @@ Agrega al final del README:
 
 ---
 
-## Ejecutar en IntelliJ IDEA (Run normal)
+## Ejecutar en IntelliJ IDEA
 ### Requisitos
 - IntelliJ IDEA
 - JDK 21: **Eclipse Temurin 21**
