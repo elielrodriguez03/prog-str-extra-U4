@@ -158,6 +158,7 @@ E5
    - Síntoma duplicados se permiten (comparación incorrecta).
    - Dónde estaba (clase/método) En la clase PrestamoService y metodo add
    - Qué cambiaste (breve)  cambie if (p.getFolio() == folio) por if (Objects.equals(p.getFolio(), folio))
+   - 
 
 
 
