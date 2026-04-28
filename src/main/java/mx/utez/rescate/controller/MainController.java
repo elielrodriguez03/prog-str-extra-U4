@@ -25,6 +25,7 @@ public class MainController {
 
     @FXML
     public void initialize() {
+
         colFolio.setCellValueFactory(cd -> new SimpleStringProperty(cd.getValue().getFolio()));
         colAlumno.setCellValueFactory(cd -> new SimpleStringProperty(cd.getValue().getAlumno()));
         colEquipo.setCellValueFactory(cd -> new SimpleStringProperty(cd.getValue().getEquipo()));
@@ -34,13 +35,13 @@ public class MainController {
 
         // ERROR INTENCIONAL (E2): no carga al iniciar.
         // PISTA: si data/prestamos.csv tiene datos pero la tabla inicia vacía, revisa initialize().
-        // service.loadFromFile();
-        // refreshTable();
+         service.loadFromFile();
+         refreshTable();
     }
 
     @FXML
     public void onAgregar() {
-        String err = service.add(txtFolio.getText(), txtAlumno.getText(), txtEquipo.getText());
+        String err =  service.add(txtFolio.getText(), txtAlumno.getText(), txtEquipo.getText());
         if (err != null) {
             alert(Alert.AlertType.ERROR, err);
             return;
