@@ -34,8 +34,8 @@ public class MainController {
 
         // ERROR INTENCIONAL (E2): no carga al iniciar.
         // PISTA: si data/prestamos.csv tiene datos pero la tabla inicia vacía, revisa initialize().
-        //service.loadFromFile();
-        //refreshTable();
+        service.loadFromFile();
+        refreshTable();
     }
 
     @FXML

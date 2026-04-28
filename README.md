@@ -140,3 +140,7 @@ comparación de cadenas con (==) lo cual es incorrecto
 Para comparar cadenas lo mejor es usar (.equals), esa fue la corrección que hice y ahora la validacion funciona.
 
 
+Error 2
+Estaban comentados lo que era service  service.loadFromFile(); y refreshTable(); lo cual no permite que se le pasen los datos 
+a la tabla  (Solo descomente los metodos)
+
