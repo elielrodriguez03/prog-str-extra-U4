@@ -35,8 +35,10 @@ public class PrestamoService {
 
         // ERROR INTENCIONAL (E5): duplicados se permiten (comparación incorrecta).
         // PISTA: comparar Strings con == puede fallar.
+
+        //Se eliminó "==" y se agrego la función .equals pasando de "p.getFolio() == folio" a "p.getFolio().equals(folio))"
         for (Prestamo p : prestamos) {
-            if (p.getFolio() == folio) {
+            if (p.getFolio().equals(folio)) {
                 return "Folio duplicado";
             }
         }
