@@ -45,7 +45,7 @@ public class PrestamoFileRepository {
         return result;
     }
 
-    public boolean save(List<Prestamo> prestamos) {
+    public void save(List<Prestamo> prestamos) {
         try {
             Files.createDirectories(path.getParent());
 
@@ -58,10 +58,8 @@ public class PrestamoFileRepository {
                 }
             }
 
-            return true;
         } catch (Exception e) {
             e.printStackTrace();
-            return false;
         }
     }
 

@@ -122,10 +122,24 @@ A00001,Juan Perez,Laptop,PENDIENTE
 ---
 
 ## Sección del alumno (llenar al final)
-Nombre:
-Usuario GitHub:
-Rama:
-Errores corregidos:
+Nombre:Diego Yael Avila Estrada
+Usuario GitHub: Aviest
+Rama: user/Aviest
+Errores corregidos: (1,2,3,5)
 
 ### Mi diagnóstico y correcciones
-(Escribe aquí)
+ERROR INTENCIONAL (E1): validación defectuosa.
+Clase PrestamoService:
+Lo que cambiamos fue que quitamos un ";" que estaba de mas y marcaba error en el if.
+
+ERROR INTENCIONAL (E5): Comparacion incorrecta
+Clase PrestamoService:
+Lo que cambiamos fue que comparar Strings con == no es lo adecuado y lo cambiamos por .equals
+
+ERROR INTENCIONAL (E2): No carga al iniciar.
+Clase MainController:
+Agregamo en el metodo initialize refreshTable(); y service.loadFromFile();
+
+ERROR INTENCIONAL (E3): Lista temporal no aplicada.
+Clase MainController:
+Al no aplicar la lista en la tabla vemos que hace falta table.setItems(tableItems);
